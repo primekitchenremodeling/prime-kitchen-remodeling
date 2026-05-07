@@ -1,2 +1,12 @@
-# prime-kitchen-remodeling
-Prime Kitchen Remodeling Seattle – Custom kitchen remodeling services including cabinets, countertops, backsplashes, and full kitchen renovations in Seattle, Washington.  Website: https://primekitchenremodeling.com
+# Prime Kitchen Remodeling Seattle
+
+We provide custom kitchen remodeling services in Seattle, Washington.
+
+Services:
+- Kitchen Remodeling
+- Cabinets Installation
+- Countertops Replacement
+- Backsplash Design
+- Full Kitchen Renovation
+
+Website: https://primekitchenremodeling.com
